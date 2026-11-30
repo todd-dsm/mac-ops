@@ -1,4 +1,5 @@
-// Cursor Config: sensible defaults
+// Shared settings for Cursor and Antigravity
+// Copy to: $HOME/Library/Application Support/{Cursor,Antigravity}/User/settings.json
 {
   "[terraform]": {
     "editor.tabSize": 2,
@@ -68,8 +69,29 @@
   "editor.showFoldingControls": "always",
   "editor.foldingHighlight": true,
   "editor.bracketPairColorization.independentColorPoolPerBracketType": true,
+  "editor.language.brackets": [],
   "editor.guides.indentation": true,
   "editor.formatOnType": false,
   "go.toolsManagement.autoUpdate": true,
-  "workbench.colorCustomizations": {}
+  "workbench.colorCustomizations": {},
+  "editor.fontFamily": "Hack",
+  "editor.fontVariations": false,
+  "markdown.extension.preview.autoShowPreviewToSide": true,
+  "claudeCode.preferredLocation": "panel",
+  "workbench.editor.enablePreview": false,
+  "workbench.sideBar.location": "right",
+  "cSpell.enabledLanguageIds": [
+    "markdown",
+    "yaml",
+    "shellscript",
+    "terraform"
+  ],
+  "cSpell.userWords": [
+    "autoops",
+    "autoopsagentpolicies",
+    "dispositioned",
+    "kubeconfig",
+    "SCRB"
+  ],
+  "window.autoDetectColorScheme": false
 }
